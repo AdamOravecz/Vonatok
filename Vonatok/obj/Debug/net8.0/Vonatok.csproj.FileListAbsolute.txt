@@ -1,0 +1,16 @@
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\bin\Debug\net8.0\Vonatok.exe
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\bin\Debug\net8.0\varakozas.txt
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\bin\Debug\net8.0\Vonatok.deps.json
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\bin\Debug\net8.0\Vonatok.runtimeconfig.json
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\bin\Debug\net8.0\Vonatok.dll
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\bin\Debug\net8.0\Vonatok.pdb
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\Vonatok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\Vonatok.AssemblyInfoInputs.cache
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\Vonatok.AssemblyInfo.cs
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\Vonatok.csproj.CoreCompileInputs.cache
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\Vonatok.dll
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\refint\Vonatok.dll
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\Vonatok.pdb
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\Vonatok.genruntimeconfig.cache
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\obj\Debug\net8.0\ref\Vonatok.dll
+C:\Users\orave\source\repos\WepApi\Vonatok\Vonatok\bin\Debug\net8.0\varakozas.json
